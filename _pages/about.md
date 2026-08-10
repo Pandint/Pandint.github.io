@@ -31,11 +31,11 @@ My major interests include Image Restoration and Video Restoration. Now, I focus
 - *2023.02*: &nbsp; One paper was accepted by IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2023).
 
 # 📝 Publications 
-- [<em>**IJCV'26**</em>] FaverNet: All-in-one Video Restoration via Frequency-Discriminative Conditioning, **Haiyu Zhao**, Yuanbiao Gou, Boyun Li, Xinyan Xiao, Wangmeng Zuo, Xi Peng* \| <a href="https://github.com/XLearning-SCU/2026-IJCV-FaverNet"><strong>Code</strong></a>
+- [<em>**IJCV'26**</em>] [FaverNet: All-in-one Video Restoration via Frequency-Discriminative Conditioning](https://link.springer.com/article/10.1007/s11263-026-02977-y?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20260808&utm_content=10.1007/s11263-026-02977-y), **Haiyu Zhao**, Yuanbiao Gou, Boyun Li, Xinyan Xiao, Wangmeng Zuo, Xi Peng* \| <a href="https://github.com/XLearning-SCU/2026-IJCV-FaverNet"><strong>Code</strong></a>
 
-- [<em>**CVPR'26**</em>] [Next-Scale Prediction: A Self-Supervised Approach for Real-World Image Denoising](https://arxiv.org/abs/2512.21038), Yiwen Shan, **Haiyu Zhao**, Peng Hu, Xi Peng, Yuanbiao Gou* \| <a href="https://github.com/XLearning-SCU/2026-CVPR-NSP"><strong>Code</strong></a>
+- [<em>**CVPR'26**</em>] [Next-Scale Prediction: A Self-Supervised Approach for Real-World Image Denoising](https://openaccess.thecvf.com/content/CVPR2026/papers/Shan_Next-Scale_Prediction_A_Self-Supervised_Approach_for_Real-World_Image_Denoising_CVPR_2026_paper.pdf), Yiwen Shan, **Haiyu Zhao**, Peng Hu, Xi Peng, Yuanbiao Gou* \| <a href="https://github.com/XLearning-SCU/2026-CVPR-NSP"><strong>Code</strong></a>
 
-- [<em>**CVPR'25**</em>] [MaIR: A Locality- and Continuity-Preserving Mamba for Image Restoration](https://arxiv.org/abs/2412.20066), Boyun Li, **Haiyu Zhao**, Wenxin Wang, Peng Hu, Yuanbiao Gou, Xi Peng \| <a href="https://github.com/XLearning-SCU/2025-CVPR-MaIR"><strong>Code</strong></a>
+- [<em>**CVPR'25**</em>] [MaIR: A Locality- and Continuity-Preserving Mamba for Image Restoration](https://openaccess.thecvf.com/content/CVPR2025/html/Li_MaIR_A_Locality-_and_Continuity-Preserving_Mamba_for_Image_Restoration_CVPR_2025_paper.html), Boyun Li, **Haiyu Zhao**, Wenxin Wang, Peng Hu, Yuanbiao Gou, Xi Peng \| <a href="https://github.com/XLearning-SCU/2025-CVPR-MaIR"><strong>Code</strong></a>
 
 - [<em>**NeurIPS'24**</em>] [AverNet: All-in-one Video Restoration for Time-varying Unknown Degradations](https://openreview.net/pdf/cd985f5642f31d02e47d062bc783deb7c2d1fa8a.pdf), **Haiyu Zhao**, Lei Tian, Xinyan Xiao, Peng Hu, Yuanbiao Gou, Xi Peng \| <a href="https://github.com/XLearning-SCU/2024-NeurIPS-AverNet"><strong>Code</strong></a>
 
