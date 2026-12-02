@@ -23,6 +23,7 @@ My major interests include Image Restoration and Video Restoration. Now, I focus
 
 
 # 🔥 News
+- *2026.11*: &nbsp; One paper was accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
 - *2026.07*: &nbsp; One paper was accepted by International Journal of Computer Vision (IJCV).
 - *2026.02*: &nbsp; One paper was accepted by IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2026). Congrats to Yiwen!
 - *2025.02*: &nbsp; One paper was accepted by IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2025). Congrats to Boyun!
@@ -31,6 +32,8 @@ My major interests include Image Restoration and Video Restoration. Now, I focus
 - *2023.02*: &nbsp; One paper was accepted by IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2023).
 
 # 📝 Publications 
+- [<em>**TPAMI'26**</em>] [LaverNet: Lightweight All-in-one Video Restoration via Selective Propagation](https://ieeexplore.ieee.org/abstract/document/11774959), **Haiyu Zhao**, Yiwen Shan, Wangmeng Zuo, Yuanbiao Gou*, and Xi Peng* \| <a href="https://github.com/Pandint/2026-TPAMI-LaverNet"><strong>Code</strong></a>
+
 - [<em>**IJCV'26**</em>] [FaverNet: All-in-one Video Restoration via Frequency-Discriminative Conditioning](https://link.springer.com/article/10.1007/s11263-026-02977-y?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20260808&utm_content=10.1007/s11263-026-02977-y), **Haiyu Zhao**, Yuanbiao Gou, Boyun Li, Xinyan Xiao, Wangmeng Zuo, Xi Peng* \| <a href="https://github.com/XLearning-SCU/2026-IJCV-FaverNet"><strong>Code</strong></a>
 
 - [<em>**CVPR'26**</em>] [Next-Scale Prediction: A Self-Supervised Approach for Real-World Image Denoising](https://openaccess.thecvf.com/content/CVPR2026/papers/Shan_Next-Scale_Prediction_A_Self-Supervised_Approach_for_Real-World_Image_Denoising_CVPR_2026_paper.pdf), Yiwen Shan, **Haiyu Zhao**, Peng Hu, Xi Peng, Yuanbiao Gou* \| <a href="https://github.com/XLearning-SCU/2026-CVPR-NSP"><strong>Code</strong></a>
